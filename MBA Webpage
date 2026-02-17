@@ -1,0 +1,58 @@
+mba-portfolio/
+  ├─ index.qmd
+  ├─ _quarto.yml
+project:
+  type: website
+
+website:
+  title: "Neha Biradar | MBA Portfolio"
+  navbar: false
+
+format:
+  html:
+    theme: cosmo
+    toc: false---
+title: "Neha Biradar"
+subtitle: "MBA Student | Business & Strategy Enthusiast"
+format: html
+---
+
+## About Me
+I am an MBA student at University Canada West with a background in business operations and corporate services. I previously worked at Cognizant and bring experience in client support, documentation, and business process coordination. I am passionate about strategy, leadership, and data-driven decision-making.
+
+## Education
+**Master of Business Administration (MBA)**  
+University Canada West, Vancouver  
+2025 – Present  
+
+**Bachelor’s Degree**  
+(Your University, India)  
+
+## Professional Experience
+**Cognizant Technology Solutions – India**  
+*Business/Process Associate*  
+- Supported corporate documentation and workflow processes  
+- Assisted cross-functional teams  
+- Maintained data accuracy and reporting
+
+## Key Projects & Academic Work
+- Strategic Management Case Analysis (INNOVEX)  
+- Organizational Diagnosis Project  
+- Emotional Intelligence in Leadership Presentation  
+- Financial & Value Chain Analysis Report
+
+## Key Skills
+- Business Strategy & Analysis  
+- Financial & Ratio Analysis  
+- Leadership & Teamwork  
+- Research & Report Writing  
+- Microsoft Excel, PowerPoint, Word  
+- Quarto & Markdown (Beginner)
+
+## Career Goals
+I aim to work in business strategy, consulting, or operations management, contributing to data-driven decisions and sustainable growth.
+
+## Contact
+📧 Email: yourname@email.com  
+🔗 LinkedIn: linkedin.com/in/yourprofile
+
